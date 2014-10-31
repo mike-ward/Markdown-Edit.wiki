@@ -32,6 +32,7 @@
     
     F8             Open HTML template in Notepad
     F9             Open settings in Notepad
+    Ctrl+F7        Open user dictionary in Notepad
 
     Ctrl+B         Bold selection / no selection insert **
     Ctrl+I         Italic selection / no selection insert *
