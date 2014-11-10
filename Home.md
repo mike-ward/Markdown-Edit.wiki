@@ -7,6 +7,7 @@
     Ctrl+S         Save file
     Ctrl+Shift+S   Save file As
     Ctrl+R         Recent files
+    Ctrl+E         Export HTML to clipboard
     Alt+F4         Exit
 
     Ctrl+W         Toggle word wrap
@@ -47,11 +48,12 @@
     Ctrl+5         Insert ##### at beginning of line
     Ctrl+6         Insert ###### at beginning of line
     
-[Markdown Syntax](http://daringfireball.net/projects/markdown/syntax)
+- [CommonMark](http://commonmark.org)
+- [Syntax Cheat Sheet (Tables, strikethrough not supported)](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 ## User Settings
 
-User settings are stored in a text file the the `AppData` folder. Placing settings in a plain file allows sharing of settings on different installations.
+User settings are stored in a text file in the `AppData` folder. Placing settings in a plain file allows sharing of settings on different installations.
 
 Typically, this folder is located at `C:\Users\<USER>\AppData\Roaming\Markdown Edit\user_settings.json`. Pressing `F9` will open this file in the system's Notepad editor. It should look something like this:
 
@@ -98,14 +100,22 @@ Themes are located in the installation directory under `\Themes`.
 
 If you create an awesome theme, send it to me and I'll add it to the distribution. I'm a lousy artist. :)
 
+## Limitations
+
+- Only supports CommonMark
+- Single document Interface
+- Syntax highlighting does not recognize multiple-line constructs. It uses regular expressions which don't understand the underlying Markdown constructs.  I'm hoping as CommonMark matures that a syntax parser (like PEG) will emerge.
+- I wrote it ;)
+
 ---
 
 ## About
 
 ### Markdown Edit
 
-Version 0.2.0  
+Version 0.2.1  
 Home Page: TBD  
+Twitter: `@mikeward_aa`  
 Source: <https://github.com/mike-ward/Markdown-Edit>
 
 ## License
