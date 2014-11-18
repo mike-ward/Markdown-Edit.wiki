@@ -13,7 +13,7 @@
     Ctrl+W         Toggle word wrap
     F7             Toggle spell checking
     F11            Toggle full screen
-    F12            Toggle preview
+    F12            Toggle preview/edit/both
     
     Tab            Indent current line/selection 2 spaces
     Shift+Tab      Out-dent current line/selection 2 spaces
@@ -27,6 +27,7 @@
     F3             Find next
     Shift+F3       Find previous
     Ctrl+H         Find and replace
+    Ctrl+G         Goto line
 
     Ctrl+Plus      Increase font size
     Ctrl+Minus     Decrease font size
@@ -113,8 +114,8 @@ If you create an awesome theme, send it to me and I'll add it to the distributio
 
 ### Markdown Edit
 
-Version 0.2.1  
-Home Page: TBD  
+Version 0.2.5  
+Home Page: <http://mike-ward.net/markdownedit>  
 Twitter: `@mikeward_aa`  
 Source: <https://github.com/mike-ward/Markdown-Edit>
 
