@@ -14,6 +14,7 @@
     F7             Toggle spell checking
     F11            Toggle full screen
     F12            Toggle preview/edit/both
+    Alt+S          Toggle auto save
     
     Tab            Indent current line/selection 2 spaces
     Shift+Tab      Out-dent current line/selection 2 spaces
@@ -28,6 +29,8 @@
     Shift+F3       Find previous
     Ctrl+H         Find and replace
     Ctrl+G         Goto line
+    Ctrl+U         Select previous header
+    Ctrl+J         Select next header
 
     Ctrl+Plus      Increase font size
     Ctrl+Minus     Decrease font size
@@ -41,6 +44,7 @@
     Ctrl+B         Bold selection / no selection insert **
     Ctrl+I         Italic selection / no selection insert *
     Ctrl+K         Code (wrap with back ticks ``) / no selection insert `
+    F5             Insert time stamp
 
     Ctrl+1         Insert # at beginning of line
     Ctrl+2         Insert ## at beginning of line
@@ -51,6 +55,10 @@
     
 - [CommonMark](http://commonmark.org)
 - [Syntax Cheat Sheet (Tables, strikethrough not supported)](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
+## Auto Save
+
+When Auto Save is enabled `Alt+S`, content is saved to the original file location 4 seconds after the last detected change. Unlike some auto-save features, this one will essentially save changes whenever typing is paused.
 
 ## User Settings
 
@@ -114,7 +122,7 @@ If you create an awesome theme, send it to me and I'll add it to the distributio
 
 ### Markdown Edit
 
-Version 0.2.5  
+Version 0.2.6  
 Home Page: <http://mike-ward.net/markdownedit>  
 Twitter: `@mikeward_aa`  
 Source: <https://github.com/mike-ward/Markdown-Edit>
