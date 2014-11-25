@@ -3,6 +3,7 @@
     F1             Show/Hide this help
 
     Ctrl+N         New file
+    Ctrl+Shift+N   Open new instance
     Ctrl+O         Open file
     Ctrl+S         Save file
     Ctrl+Shift+S   Save file As
@@ -122,7 +123,7 @@ If you create an awesome theme, send it to me and I'll add it to the distributio
 
 ### Markdown Edit
 
-Version 0.2.6  
+Version 0.2.7  
 Home Page: <http://mike-ward.net/markdownedit>  
 Twitter: `@mikeward_aa`  
 Source: <https://github.com/mike-ward/Markdown-Edit>
