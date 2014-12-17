@@ -5,6 +5,7 @@
     Ctrl+N         New file
     Ctrl+Shift+N   Open new instance
     Ctrl+O         Open file
+    Ctrl+Shift+O   Insert file
     Ctrl+S         Save file
     Ctrl+Shift+S   Save file As
     Ctrl+R         Recent files
@@ -123,7 +124,7 @@ If you create an awesome theme, send it to me and I'll add it to the distributio
 
 ### Markdown Edit
 
-Version 0.2.7  
+Version 1.0.2  
 Home Page: <http://mike-ward.net/markdownedit>  
 Twitter: `@mikeward_aa`  
 Source: <https://github.com/mike-ward/Markdown-Edit>
