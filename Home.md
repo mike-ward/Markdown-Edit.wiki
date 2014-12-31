@@ -8,4 +8,4 @@
 
 ### Version 1.3
 
-Waiting for ideas...
+- Settings dialog
