@@ -10,14 +10,16 @@
 
 - Settings dialog (for more common stuff)
   * Single modal dialog (in-frame?)
-  * Activated from icon on tool bar
+  * Activated from icon on the toolbar
 - Review mode (could just be keyboard shortcuts to open next/previous file in folder)
+- Hanging indent for word wrapped lists and blockquotes only (not sure this is possible in Avalon Edit)
 
 ### Version 1.4
 
 - Multiple Document Interface
   * No tabs
-  * Maybe round, numbered buttons in title bar for nav
+  * Numbered buttons in the title bar for navigation plus keyboard shortcuts
+  * Keep the single document interface feel
   * Opt-in. Ctrl+Shift+N to open new slot
   * Remember open documents in this mode
 
