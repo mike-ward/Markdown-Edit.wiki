@@ -9,4 +9,16 @@
 ### Version 1.3
 
 - Settings dialog
-- Translations
+- Review mode (could just be keyboard shortcuts to open next/previous file in folder)
+
+### Version 1.4
+
+- Multiple Document Interface
+  * No tabs
+  * Maybe round, numbered buttons in title bar for nav
+  * Opt in. Ctrl+Shift+N to open to slot
+  * Remember open documents in this mode
+
+### Version 1.5
+
+- Provide for localization
