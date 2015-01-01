@@ -9,3 +9,4 @@
 ### Version 1.3
 
 - Settings dialog
+- Translations
