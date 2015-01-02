@@ -3,6 +3,7 @@
 ### Version 1.2
 
 - Add common symbols to default snippets
+- Snippet parameters
 - Remember cursor position in recent files
 - List continuation (when typing) - done
 
