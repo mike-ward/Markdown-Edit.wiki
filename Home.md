@@ -2,7 +2,7 @@
 
 ### Version 1.2
 
-- Insert symbols dialog (like WriteMonkey)
+- Add common symbols to default snippets
 - Remember cursor position in recent files
 - List continuation (when typing) - done
 
