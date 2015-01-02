@@ -3,9 +3,9 @@
 ### Version 1.2
 
 - Add common symbols to default snippets
-- Snippet parameters
+- Snippet parameters - implemented
 - Remember cursor position in recent files
-- List continuation (when typing) - done
+- List continuation (when typing) - implemented
 
 ### Version 1.3
 
