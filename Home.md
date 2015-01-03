@@ -2,7 +2,7 @@
 
 ### Version 1.2
 
-- Add common symbols to default snippets
+- Add common symbols to default snippets - implemented
 - Snippet parameters - implemented
 - Remember cursor position in recent files
 - List continuation (when typing) - implemented
