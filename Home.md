@@ -4,7 +4,7 @@
 
 - Add common symbols to default snippets - implemented
 - Snippet parameters - implemented
-- Remember cursor position in recent files
+- Remember cursor position in recent files - implemented
 - List continuation (when typing) - implemented
 
 ### Version 1.3
