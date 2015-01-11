@@ -45,6 +45,8 @@ There are a number of ways to contribute:
 - Pull Requests: Please check with me before you write something. I may already be working on that feature. Don't be surprised if I extensively edit your pull request. I'm anal that way. (I'm also a ReSharper freak).
 - Fix My Prose: Dammit Jim, I'm a programmer, not an English major.
 - Snippets, Templates, and Themes: Got a cool theme or some killer snippets? Send them to me. Better yet, open an issue and put them there so we can all see and comment on them.
+- Logo - Something that incorporates the current icon with the name. [insert Dammit Jim comment here]
+- Write a review (a nice one I hope)
 
 ## Tools Required to Build
 
