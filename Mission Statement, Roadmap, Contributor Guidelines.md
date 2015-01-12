@@ -8,7 +8,7 @@ The Markdown Edit project is open to all and your participation at any level is 
 
 ## Roadmap
 
-## Version 1.3
+### Version 1.3
 
 - Settings dialog (for more common stuff)
   + Single modal dialog (in-frame?)
