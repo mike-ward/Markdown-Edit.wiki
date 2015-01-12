@@ -8,12 +8,13 @@ The Markdown Edit project is open to all and your participation at any level is 
 
 ## Roadmap
 
-### Version 1.2
+## Version 1.3
 
-- Add common symbols to default snippets - implemented
-- Snippet parameters - implemented
-- Remember cursor position in recent files - implemented
-- List continuation (when typing) - implemented
+- Settings dialog (for more common stuff)
+  + Single modal dialog (in-frame?)
+  + Activated from icon on the toolbar
+- Review mode (could just be keyboard shortcuts to open next/previous file in folder)
+0 Hanging indent for word wrapped lists and blockquotes only (not sure this is possible in Avalon Edit)
 
 ### Version 1.4
 
