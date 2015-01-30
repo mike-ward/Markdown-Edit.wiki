@@ -10,11 +10,11 @@ The Markdown Edit project is open to all and your participation at any level is 
 
 ### Version 1.3
 
-- Settings dialog (for more common stuff)
+- Settings dialog (Implemented)
   + Single modal dialog (in-frame?)
   + Activated from icon on the toolbar
-- Review mode (could just be keyboard shortcuts to open next/previous file in folder)
-0 Hanging indent for word wrapped lists and blockquotes only (not sure this is possible in Avalon Edit)
+- Review mode (could just be keyboard shortcuts to open next/previous file in folder) (deferred)
+- Hanging indent for word wrapped lists and blockquotes only (not sure this is possible in Avalon Edit) (deferred)
 
 ### Version 1.4
 
