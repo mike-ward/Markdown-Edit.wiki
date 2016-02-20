@@ -1,8 +1,8 @@
-# Welcome to the Markdown-Edit wiki!
+# About Markdown Edit
 
 ## Philosophy
 
-Markdown Edit is low distraction editor for Windows. If focuses on producing text documents that happen to format nicely into Web pages. It places an emphasis on content and keyboard shortcuts. 
+Markdown Edit is low distraction editor for Windows. If focuses on producing text documents that happen to format nicely into Web pages. It places an emphasis on content and keyboard shortcuts. Don't let this dissuade you. Markdown Edit is a power-house of an editor. It does it job quietly and without fanfare.
 
 ## Style
 
