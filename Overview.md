@@ -9,7 +9,7 @@ background until you need them.
 
 For the most part, the navigation controls are hidden in MDE. There are a few of the more common tools visible in title bar.
 
-![overview-main](assets/overview-main.png)
+![overview-main](assets/overview/overview-main.png)
 
 ## F1
 
