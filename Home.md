@@ -1,11 +1,11 @@
 About Markdown Edit
 ===================
 
-Markdown Edit (MDE) is low distraction editor for Windows. If focuses on
+Markdown Edit (MDE) is low distraction editor for Windows. MDE focuses on
 producing text documents that can be transformed into Web pages and
 documents. It places an emphasis on content and keyboard shortcuts.
 Don't let this dissuade you. Markdown Edit is a power-house of an
-editor. It does it job quietly and without fanfare.
+editor. It does its job quietly and without fanfare.
 
 Style
 -----
