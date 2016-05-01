@@ -162,7 +162,7 @@ therefore I have to document as I am doing here).
     part of the superhero axiom.
 
 -   Inline rendering is accomplished with `\\( ... \\)`. You can
-    configure MathJax to use `$ ... $`, but it leads to some awkward
+    configure MathJax to use `$ ... $`, [Please add how to do it] but it leads to some awkward
     situations with text involving currency symbols.
 
 
