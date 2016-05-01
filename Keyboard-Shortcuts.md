@@ -75,4 +75,4 @@
 
 -   [Markdown Tutorial](http://markdowntutorial.com/)
 
--   [CommonMark](http://commonmark.org)
+-   [CommonMark](http://commonmark.org/help/)
