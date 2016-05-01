@@ -163,7 +163,8 @@ therefore I have to document as I am doing here).
 
 -   Inline rendering is accomplished with `\\( ... \\)`. You can
     configure MathJax to use `$ ... $`, but it leads to some awkward
-    situations with text involving currency symbols. If one would want it it can be achieved by using
+    situations with text involving currency symbols. If one would want it it can be achieved by using:
+```
     <!-- Scripts to handle MathJax -->
     <script type="text/x-mathjax-config">
     MathJax.Hub.Config({
@@ -172,4 +173,5 @@ therefore I have to document as I am doing here).
     </script>
     <script async src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
     <script async src="http://markdownedit.com/assets/js/mathjax-scripts.js"></script>
+```
 
